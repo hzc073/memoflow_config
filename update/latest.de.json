@@ -2,11 +2,11 @@
   "schema_version": 3,
   "version_info": {
     "android": {
-      "latest_version": "1.0.41",
+      "latest_version": "1.0.43",
       "force_update": false,
       "update_source": "full",
-      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41-full-arm64-v8a-release.apk",
-      "publish_at": "2026-11-16T13:33:50Z"
+      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43-full-arm64-v8a-release.apk",
+      "publish_at": "2026-12-17T04:42:18Z"
     },
     "ios": {
       "latest_version": "1.0.14",
@@ -16,11 +16,11 @@
       "publish_at": "2026-02-21T00:00:00Z"
     },
     "windows": {
-      "latest_version": "1.0.41",
+      "latest_version": "1.0.43",
       "force_update": false,
       "update_source": "full",
-      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41_windows_x64_setup.exe",
-      "publish_at": "2026-11-16T13:33:50Z"
+      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43_windows_x64_setup.exe",
+      "publish_at": "2026-12-17T04:42:18Z"
     }
   },
   "notice_enabled": false,
@@ -30,16 +30,16 @@
   "notices": [],
   "updates": [
     {
-      "id": "update-android-full-1.0.41",
+      "id": "update-android-full-1.0.43",
       "status": "public",
       "priority": 0,
       "platform": "android",
       "channel": "full",
-      "version": "1.0.41",
+      "version": "1.0.43",
       "force": false,
-      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41-full-arm64-v8a-release.apk",
-      "release_note_id": "20261116133350000",
-      "publish_at": "2026-11-16T13:33:50Z",
+      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43-full-arm64-v8a-release.apk",
+      "release_note_id": "20261217043656117",
+      "publish_at": "2026-12-17T04:42:18Z",
       "audience": {
         "platforms": [
           "android"
@@ -52,16 +52,16 @@
       }
     },
     {
-      "id": "update-windows-full-1.0.41",
+      "id": "update-windows-full-1.0.43",
       "status": "public",
       "priority": 0,
       "platform": "windows",
       "channel": "full",
-      "version": "1.0.41",
+      "version": "1.0.43",
       "force": false,
-      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41_windows_x64_setup.exe",
-      "release_note_id": "20261116133350000",
-      "publish_at": "2026-11-16T13:33:50Z",
+      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43_windows_x64_setup.exe",
+      "release_note_id": "20261217043656117",
+      "publish_at": "2026-12-17T04:42:18Z",
       "audience": {
         "platforms": [
           "windows"
@@ -73,17 +73,20 @@
     }
   ],
   "announcement": {
-    "id": "20261116133350000",
+    "id": "20261217043656117",
     "title": "Versionshinweise",
     "show_when_up_to_date": false,
     "contents": {
       "de": [
-        "Unterstützung für Memos 0.31, das Anheften von Notizen und Widget-Aktionen hinzugefügt sowie Listen, Teilen und Darstellung verbessert.",
-        "Bekanntes Problem: Die App-Sperre funktioniert nicht richtig!",
-        "Die macOS-Version hat die Prüfung nicht bestanden. Installationspakete für Apple-Plattformen sind über die QQ-Gruppe erhältlich."
+        "Dieses Update verbessert die Synchronisierung zwischen Geräten, die Bearbeitung von Listen und die Datenverwaltung unter Windows. Auch Probleme mit der App-Sperre und der Anmeldung bei einigen Konten wurden behoben.",
+        "Nach dem Update müssen einige Geräte erneut gekoppelt werden. Prüfen Sie, ob der Name der Bibliothek und der sechsstellige Code auf beiden Geräten übereinstimmen. Die Übertragung im lokalen Netzwerk ist unverschlüsselt. Verwenden Sie nur vertrauenswürdige Netzwerke. Nach der Kopplung werden Änderungen und Löschungen in beide Richtungen synchronisiert."
       ]
     },
-    "new_donor_ids": []
+    "new_donor_ids": [
+      "5604_wechat",
+      "2407_lei",
+      "6455_tong"
+    ]
   },
   "donors": [
     {
@@ -238,6 +241,46 @@
     }
   ],
   "release_notes": [
+    {
+      "version": "1.0.43",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "category": "feature",
+          "contents": {
+            "de": [
+              "Eine Anleitung führt durch die Gerätesynchronisierung. Sie können eine Bibliothek teilen oder einer beitreten, Gerätenamen und Anmerkungen ändern und auswählen, was synchronisiert wird.",
+              "Listen und Aufgaben lassen sich jetzt über mehrere Ebenen einrücken. Nummerierte Listen werden automatisch fortgesetzt. Unter Windows können Sie Karten per Doppelklick bearbeiten und mit der Tabulatortaste einrücken.",
+              "Unter Windows und macOS können Sie festlegen, wie sich die Seitenleiste öffnet. Ihre Auswahl wird gespeichert.",
+              "Unter Windows können Sie den Datenordner wählen, den Speicherverbrauch prüfen und Daten verschieben. Auch Installation, Aktualisierung und Deinstallation wurden vereinfacht."
+            ]
+          }
+        },
+        {
+          "category": "improvement",
+          "contents": {
+            "de": [
+              "Geräteverwaltung und Synchronisierungswarteschlange sind jetzt an einem Ort. Verbessert wurden die Gerätesuche, der Verbindungsaufbau nach Unterbrechungen, die Fortsetzung von Anhangsübertragungen und die Behandlung von Bearbeitungskonflikten.",
+              "Tags werden einheitlich angezeigt und gefiltert. Leere Tags sind standardmäßig ausgeblendet. Die zufällige Überprüfung berücksichtigt auch untergeordnete Tags.",
+              "Die Zurück-Geste und die Navigation auf Smartphones wurden verbessert. Auf dem iPhone funktioniert die Rückkehr aus der Detailansicht einer Notiz wieder."
+            ]
+          }
+        },
+        {
+          "category": "fix",
+          "contents": {
+            "de": [
+              "Die App-Sperre konnte nach dem vollständigen Beenden und erneuten Öffnen der App umgangen werden. Dieser Fehler wurde behoben.",
+              "Die Anmeldung bei einigen Memos-Servern funktioniert wieder. „Entdecken“ ist wieder neben „Bereiche“ verfügbar.",
+              "Die Textfarbe von Notizen im Dunkelmodus wurde korrigiert. Das Eingabefeld auf der Desktop-Startseite ist wieder zentriert.",
+              "Unter Windows konnte die Trennung eines Datenlaufwerks dazu führen, dass Notizen irrtümlich als gelöscht erkannt wurden und eine Synchronisierung ausgelöst wurde. Dieser Fehler wurde behoben.",
+              "Ein Absturz bei der Suche nach Geräten in der Nähe auf Apple-Geräten und ein Problem mit der automatischen Synchronisierung unter iOS wurden behoben.",
+              "Unter macOS wurden Probleme mit dem Einstellungsfenster behoben. Im Editor und im Schnelleingabefenster lassen sich wieder Fotos aufnehmen."
+            ]
+          }
+        }
+      ]
+    },
     {
       "version": "1.0.41",
       "date": "2026-11-16",

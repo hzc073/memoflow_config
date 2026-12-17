@@ -2,11 +2,11 @@
   "schema_version": 3,
   "version_info": {
     "android": {
-      "latest_version": "1.0.41",
+      "latest_version": "1.0.43",
       "force_update": false,
       "update_source": "full",
-      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41-full-arm64-v8a-release.apk",
-      "publish_at": "2026-11-16T13:33:50Z"
+      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43-full-arm64-v8a-release.apk",
+      "publish_at": "2026-12-17T04:42:18Z"
     },
     "ios": {
       "latest_version": "1.0.14",
@@ -16,11 +16,11 @@
       "publish_at": "2026-02-21T00:00:00Z"
     },
     "windows": {
-      "latest_version": "1.0.41",
+      "latest_version": "1.0.43",
       "force_update": false,
       "update_source": "full",
-      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41_windows_x64_setup.exe",
-      "publish_at": "2026-11-16T13:33:50Z"
+      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43_windows_x64_setup.exe",
+      "publish_at": "2026-12-17T04:42:18Z"
     }
   },
   "notice_enabled": false,
@@ -30,16 +30,16 @@
   "notices": [],
   "updates": [
     {
-      "id": "update-android-full-1.0.41",
+      "id": "update-android-full-1.0.43",
       "status": "public",
       "priority": 0,
       "platform": "android",
       "channel": "full",
-      "version": "1.0.41",
+      "version": "1.0.43",
       "force": false,
-      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41-full-arm64-v8a-release.apk",
-      "release_note_id": "20261116133350000",
-      "publish_at": "2026-11-16T13:33:50Z",
+      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43-full-arm64-v8a-release.apk",
+      "release_note_id": "20261217043656117",
+      "publish_at": "2026-12-17T04:42:18Z",
       "audience": {
         "platforms": [
           "android"
@@ -52,16 +52,16 @@
       }
     },
     {
-      "id": "update-windows-full-1.0.41",
+      "id": "update-windows-full-1.0.43",
       "status": "public",
       "priority": 0,
       "platform": "windows",
       "channel": "full",
-      "version": "1.0.41",
+      "version": "1.0.43",
       "force": false,
-      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41_windows_x64_setup.exe",
-      "release_note_id": "20261116133350000",
-      "publish_at": "2026-11-16T13:33:50Z",
+      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43_windows_x64_setup.exe",
+      "release_note_id": "20261217043656117",
+      "publish_at": "2026-12-17T04:42:18Z",
       "audience": {
         "platforms": [
           "windows"
@@ -73,17 +73,20 @@
     }
   ],
   "announcement": {
-    "id": "20261116133350000",
+    "id": "20261217043656117",
     "title": "版本更新公告",
     "show_when_up_to_date": false,
     "contents": {
       "zh-Hans": [
-        "新增 Memos 0.31 适配、笔记钉住和桌面组件交互，优化列表、分享及显示体验。",
-        "已知问题：应用锁无法正常使用！！",
-        "由于 macOS 版本未通过审核，需要苹果安装包的用户请加入 QQ 群获取。"
+        "本次更新主要改进多设备同步、列表编辑和 Windows 数据管理，修复应用锁失效及部分账号登录失败的问题。",
+        "升级提示：部分设备需要重新配对，请核对两端的资料库名称和六位数字。局域网传输未加密，请仅在可信网络下使用，配对后笔记的修改和删除会双向同步。"
       ]
     },
-    "new_donor_ids": []
+    "new_donor_ids": [
+      "5604_wechat",
+      "2407_lei",
+      "6455_tong"
+    ]
   },
   "donors": [
     {
@@ -238,6 +241,46 @@
     }
   ],
   "release_notes": [
+    {
+      "version": "1.0.43",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "category": "feature",
+          "contents": {
+            "zh-Hans": [
+              "新增设备同步引导，支持共享或加入资料库、修改设备名称和备注，自定义同步内容",
+              "列表和待办支持多级缩进、有序列表自动续号，Windows 支持双击卡片编辑及 Tab 缩进",
+              "Windows 和 macOS 支持自定义侧边栏展开方式，并记住选择",
+              "Windows 支持自定义数据目录、查看存储占用和迁移数据，优化安装、升级及卸载流程"
+            ]
+          }
+        },
+        {
+          "category": "improvement",
+          "contents": {
+            "zh-Hans": [
+              "整合设备管理与同步队列，优化设备发现、断线重连、附件续传和多端编辑冲突处理",
+              "统一标签显示与筛选规则，默认隐藏空标签，随机漫步支持匹配子标签",
+              "优化手机端返回手势和页面层级，修复 iPhone 笔记详情页返回异常"
+            ]
+          }
+        },
+        {
+          "category": "fix",
+          "contents": {
+            "zh-Hans": [
+              "修复应用彻底退出后重新打开可能跳过应用锁的问题",
+              "修复部分 Memos 服务器登录失败的问题，恢复「空间」旁的「探索」入口",
+              "修复夜间模式笔记正文颜色异常、桌面首页输入框未居中的问题",
+              "修复 Windows 数据盘断开后可能误判笔记删除并触发同步的问题",
+              "修复苹果设备搜索附近设备时闪退及 iOS 自动同步异常",
+              "修复 macOS 设置窗口异常及编辑器、快速输入窗口无法拍照的问题"
+            ]
+          }
+        }
+      ]
+    },
     {
       "version": "1.0.41",
       "date": "2026-11-16",

@@ -2,11 +2,11 @@
   "schema_version": 3,
   "version_info": {
     "android": {
-      "latest_version": "1.0.41",
+      "latest_version": "1.0.43",
       "force_update": false,
       "update_source": "full",
-      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41-full-arm64-v8a-release.apk",
-      "publish_at": "2026-11-16T13:33:50Z"
+      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43-full-arm64-v8a-release.apk",
+      "publish_at": "2026-12-17T04:42:18Z"
     },
     "ios": {
       "latest_version": "1.0.14",
@@ -16,11 +16,11 @@
       "publish_at": "2026-02-21T00:00:00Z"
     },
     "windows": {
-      "latest_version": "1.0.41",
+      "latest_version": "1.0.43",
       "force_update": false,
       "update_source": "full",
-      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41_windows_x64_setup.exe",
-      "publish_at": "2026-11-16T13:33:50Z"
+      "url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43_windows_x64_setup.exe",
+      "publish_at": "2026-12-17T04:42:18Z"
     }
   },
   "notice_enabled": false,
@@ -30,16 +30,16 @@
   "notices": [],
   "updates": [
     {
-      "id": "update-android-full-1.0.41",
+      "id": "update-android-full-1.0.43",
       "status": "public",
       "priority": 0,
       "platform": "android",
       "channel": "full",
-      "version": "1.0.41",
+      "version": "1.0.43",
       "force": false,
-      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41-full-arm64-v8a-release.apk",
-      "release_note_id": "20261116133350000",
-      "publish_at": "2026-11-16T13:33:50Z",
+      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43-full-arm64-v8a-release.apk",
+      "release_note_id": "20261217043656117",
+      "publish_at": "2026-12-17T04:42:18Z",
       "audience": {
         "platforms": [
           "android"
@@ -52,16 +52,16 @@
       }
     },
     {
-      "id": "update-windows-full-1.0.41",
+      "id": "update-windows-full-1.0.43",
       "status": "public",
       "priority": 0,
       "platform": "windows",
       "channel": "full",
-      "version": "1.0.41",
+      "version": "1.0.43",
       "force": false,
-      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.41/MemoFlow_v1.0.41_windows_x64_setup.exe",
-      "release_note_id": "20261116133350000",
-      "publish_at": "2026-11-16T13:33:50Z",
+      "download_url": "https://github.com/hzc073/memoflow/releases/download/v1.0.43/MemoFlow_v1.0.43_windows_x64_setup.exe",
+      "release_note_id": "20261217043656117",
+      "publish_at": "2026-12-17T04:42:18Z",
       "audience": {
         "platforms": [
           "windows"
@@ -73,17 +73,20 @@
     }
   ],
   "announcement": {
-    "id": "20261116133350000",
+    "id": "20261217043656117",
     "title": "アップデートのお知らせ",
     "show_when_up_to_date": false,
     "contents": {
       "ja": [
-        "Memos 0.31 への対応、ノートの固定、ウィジェット操作を追加し、一覧・共有・表示を改善しました。",
-        "既知の問題：アプリロックが正常に動作しません！",
-        "macOS 版は審査に通過していません。Apple プラットフォーム向けのインストーラーが必要な方は、QQ グループに参加して入手してください。"
+        "デバイス間の同期、リスト編集、Windows のデータ管理を改善しました。アプリロックが機能しない問題や、一部のアカウントでログインできない問題も修正しました。",
+        "更新後、一部のデバイスでは再ペアリングが必要です。両方のデバイスでライブラリ名と6桁のコードが一致することを確認してください。LAN 内の通信は暗号化されないため、信頼できるネットワークでのみご利用ください。ペアリング後はノートの編集と削除が双方向に同期されます。"
       ]
     },
-    "new_donor_ids": []
+    "new_donor_ids": [
+      "5604_wechat",
+      "2407_lei",
+      "6455_tong"
+    ]
   },
   "donors": [
     {
@@ -238,6 +241,46 @@
     }
   ],
   "release_notes": [
+    {
+      "version": "1.0.43",
+      "date": "2026-12-17",
+      "items": [
+        {
+          "category": "feature",
+          "contents": {
+            "ja": [
+              "デバイス同期のガイドを追加しました。ライブラリの共有や参加、デバイス名とメモの編集、同期する内容の選択ができます。",
+              "リストとタスクを複数の階層に分けられるようになり、番号付きリストでは自動で連番が振られます。Windows ではカードのダブルクリックで編集でき、Tab キーでインデントできます。",
+              "Windows と macOS でサイドバーの展開方法を選べるようになりました。設定は次回も維持されます。",
+              "Windows でデータの保存先を選び、使用容量を確認してデータを移動できます。インストール、更新、アンインストールの手順も改善しました。"
+            ]
+          }
+        },
+        {
+          "category": "improvement",
+          "contents": {
+            "ja": [
+              "デバイス管理と同期キューを一か所にまとめ、デバイスの検出、再接続、添付ファイルの転送再開、複数のデバイス間での編集の競合処理を改善しました。",
+              "タグの表示と絞り込みのルールを統一し、空のタグを標準で非表示にしました。「ランダムレビュー」では子タグも対象になります。",
+              "スマートフォンでの戻るジェスチャーと画面遷移を改善し、iPhone でノートの詳細画面から戻れない問題を修正しました。"
+            ]
+          }
+        },
+        {
+          "category": "fix",
+          "contents": {
+            "ja": [
+              "アプリを完全に終了してから開き直すと、アプリロックがかからないことがある問題を修正しました。",
+              "一部の Memos サーバーにログインできない問題を修正し、「スペース」の隣に「探索」を再表示しました。",
+              "ダークモードでノート本文の色が正しく表示されない問題と、デスクトップ版のホーム画面で入力欄が中央からずれる問題を修正しました。",
+              "Windows でデータ用ドライブが切断されると、ノートが削除されたと誤認して同期が始まることがある問題を修正しました。",
+              "Apple 製デバイスで近くのデバイスを検索するとアプリが終了する問題と、iOS の自動同期の不具合を修正しました。",
+              "macOS で設定ウィンドウが正常に動作しない問題と、エディターやクイック入力ウィンドウで写真を撮影できない問題を修正しました。"
+            ]
+          }
+        }
+      ]
+    },
     {
       "version": "1.0.41",
       "date": "2026-11-16",
