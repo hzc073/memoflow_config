@@ -1,0 +1,44 @@
+{
+  "id": "20261217043656117",
+  "locale": "en",
+  "title": "Release Notes",
+  "summary": [
+    "This update improves device sync, list editing, and data management on Windows. It also fixes issues with App Lock and sign-in for some accounts.",
+    "After updating, you may need to pair some devices again. Check that the library name and six-digit code match on both devices. Local network transfers are unencrypted. Use only trusted networks. Once paired, devices sync edits and deletions in both directions."
+  ],
+  "items": [
+    {
+      "category": "feature",
+      "contents": [
+        "Guided setup lets you share or join a library, rename devices, add device notes, and choose what to sync.",
+        "Lists and tasks now support multiple indentation levels. Numbered lists continue automatically. On Windows, double-click a card to edit it and press Tab to indent.",
+        "On Windows and macOS, choose how the sidebar opens. MemoFlow remembers your choice.",
+        "On Windows, choose a data folder, see how much space you use, and move your data. Installation, updates, and uninstallation are easier."
+      ]
+    },
+    {
+      "category": "improvement",
+      "contents": [
+        "Device management and the sync queue are now in one place. Improved device discovery, reconnection, resuming attachment transfers, and handling of conflicting edits across devices.",
+        "Tags now appear and filter consistently. Empty tags are hidden by default, and Random Review includes subtags.",
+        "Improved back gestures and navigation on mobile. Fixed an issue with going back from note details on iPhone."
+      ]
+    },
+    {
+      "category": "fix",
+      "contents": [
+        "Fixed an issue that could bypass App Lock after quitting and reopening the app.",
+        "Fixed sign-in failures on some Memos servers and restored Explore alongside Spaces.",
+        "Fixed incorrect note text colors in dark mode and centered the input box on the desktop home page.",
+        "Fixed an issue on Windows where disconnecting a data drive could cause notes to be treated as deleted and trigger a sync.",
+        "Fixed a crash when searching for nearby devices on Apple devices and an issue with automatic sync on iOS.",
+        "Fixed problems with the Settings window on macOS and restored camera capture in the editor and Quick Input window."
+      ]
+    }
+  ],
+  "translation": {
+    "source_locale": "zh-Hans",
+    "source_hash": "b63ef42dbc62910fc42b9529e29fdac05c89a3c59beae8593b8acb6dcfdb6564",
+    "status": "reviewed"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "20261217043656117",
+  "locale": "pt-BR",
+  "title": "Notas da versão",
+  "summary": [
+    "Esta atualização melhora a sincronização entre dispositivos, a edição de listas e o gerenciamento de dados no Windows. Também corrige falhas no bloqueio do app e no login de algumas contas.",
+    "Após a atualização, talvez seja necessário emparelhar alguns dispositivos novamente. Confira se o nome da biblioteca e o código de seis dígitos são iguais nos dois dispositivos. As transferências na rede local não têm criptografia. Use apenas redes confiáveis. Após o emparelhamento, as edições e exclusões de notas são sincronizadas nos dois sentidos."
+  ],
+  "items": [
+    {
+      "category": "feature",
+      "contents": [
+        "O novo guia de sincronização permite compartilhar uma biblioteca ou entrar em uma existente, editar nomes e observações dos dispositivos e escolher o que sincronizar.",
+        "Listas e tarefas agora aceitam vários níveis de recuo. A numeração das listas continua automaticamente. No Windows, clique duas vezes em um cartão para editá-lo e use Tab para aumentar o recuo.",
+        "No Windows e no macOS, você pode escolher como a barra lateral se abre. O app memoriza sua escolha.",
+        "No Windows, escolha a pasta de dados, confira o espaço usado e mova seus dados. Também simplificamos a instalação, a atualização e a desinstalação."
+      ]
+    },
+    {
+      "category": "improvement",
+      "contents": [
+        "O gerenciamento de dispositivos e a fila de sincronização agora ficam juntos. Melhoramos a busca de dispositivos, a reconexão, a retomada de transferências de anexos e o tratamento de conflitos de edição entre dispositivos.",
+        "As etiquetas seguem os mesmos critérios de exibição e filtragem. Etiquetas vazias ficam ocultas por padrão, e a Revisão Aleatória inclui etiquetas secundárias.",
+        "Melhoramos o gesto de voltar e a navegação no celular. Corrigimos uma falha ao voltar da tela de detalhes de uma nota no iPhone."
+      ]
+    },
+    {
+      "category": "fix",
+      "contents": [
+        "Corrigimos uma falha que podia ignorar o bloqueio do app após fechá-lo por completo e abri-lo novamente.",
+        "Corrigimos falhas de login em alguns servidores Memos e restauramos o acesso a Explorar ao lado de Espaços.",
+        "Corrigimos a cor do texto das notas no modo escuro e centralizamos o campo de entrada na tela inicial da versão para computador.",
+        "No Windows, corrigimos uma falha que podia marcar notas como excluídas por engano e iniciar a sincronização quando a unidade de dados era desconectada.",
+        "Corrigimos o fechamento inesperado do app ao buscar dispositivos próximos em aparelhos Apple e uma falha na sincronização automática do iOS.",
+        "No macOS, corrigimos problemas na janela de ajustes e restauramos a captura de fotos no editor e na janela de entrada rápida."
+      ]
+    }
+  ],
+  "translation": {
+    "source_locale": "zh-Hans",
+    "source_hash": "b63ef42dbc62910fc42b9529e29fdac05c89a3c59beae8593b8acb6dcfdb6564",
+    "status": "reviewed"
+  }
+}
