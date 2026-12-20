@@ -20,7 +20,7 @@
   - `latest_announcement_id`
 - 任何面向客户端的版本列表，尤其 `release_notes`，都必须按“最新版本在最上面”的顺序输出。
 - `items[].category` 应保持稳定，默认使用 `feature`、`improvement`、`fix`，不要随意改成展示文案。
-- 修改配置前，先参考 `README.md`、`update/README.md` 与现有 JSON 结构，避免臆造字段。
+- 修改配置时先核对相邻 JSON 样例。涉及字段、公告或版本结构时查 `update/README.md`，涉及仓库布局、构建或发布时查 `README.md`。结构不明时核对两份文档，仍有歧义再问。
 
 ## JSON 与编码要求
 - 所有 `.json` 文件必须保存为 `UTF-8`（无 BOM）。
